@@ -1,0 +1,4 @@
+INDEX VERSION 1.131+C:\Users\Asus\eclipse-workspace\JavaFX\.metadata\.plugins\org.eclipse.jdt.core
+1657330681.index
+796108626.index
+1865797976.index

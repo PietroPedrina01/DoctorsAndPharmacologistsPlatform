@@ -1,0 +1,4 @@
+pfizer 15 6 2022 1 Bussolengo Verona
+antinfluenzale 28 6 2022 1 Bussolengo Verona
+moderna 15 6 2021 2 Centro-Atlante Verona
+moderna 15 6 2020 1 Centro-Atlante Verona

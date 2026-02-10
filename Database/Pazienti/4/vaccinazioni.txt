@@ -1,0 +1,3 @@
+sinovac 24 6 2022 1 Centro-Atlante Verona
+antinfluenzale 28 5 2022 1 Bussolengo Verona
+moderna 15 1 2022 1 Centro-Atlante Verona

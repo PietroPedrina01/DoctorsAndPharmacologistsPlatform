@@ -1,0 +1,4 @@
+#vaccino #data(00 00 0000) #dose #sede #provincia
+pfizer 2 10 2020 1 Bussolengo Verona
+pfizer 11 01 2021 2 Verona	Verona
+astrazeneca 25 08 2021 3 Vicenza Vicenza

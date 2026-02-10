@@ -1,0 +1,6 @@
+01 01 2001 		#data della segnalazione
+02 02 2002		#data della reazione
+2 				#gravita
+asma 			#tipo di reazione
+115151			#codice paziente
+Carlo Combi 	#Medico
